@@ -1,36 +1,6 @@
 <resources>
-    <string name="app_name">Nhắc Con • YouTube Guard</string>
-    <string name="author_credit">Tác giả · Lê Kim Phi (\@lekkmphi)</string>
-    <string name="project_credit">Nhắc Con • YouTube Guard　 v%1$s　 ·　 Giấy phép MIT</string>
-    <string name="brand">Nhắc Con <font color="#F3D37A">• YouTube Guard</font></string>
-    <string name="pin_clock">Dành cho bố mẹ · Giờ TV: %1$s</string>
-    <string name="pin_hint">Mật khẩu gồm 4 chữ số</string>
-    <string name="holiday_status">%1$s · Ngày lễ</string>
-    <string name="officer">CHÚ CÔNG AN NHẮC CON:</string>
-    <string name="step_hint">◀  ▶　 Điều chỉnh　 •　 Tự động lưu</string>
-    <string name="security_hint">Mật khẩu có 4 số. Bàn phím tạm khóa trong 30 giây nếu nhập sai liên tiếp.</string>
-    <string name="remove_title">Gỡ ứng dụng?</string>
-    <string name="used_today">Đã xem %1$s　›</string>
-    <string name="reset_title">Đặt lại giờ xem hôm nay?</string>
-    <string name="reset_hint">Đã xem %1$s. Đặt lại về 0 sẽ giữ nguyên giờ thưởng, lịch xem và các khung giờ cấm.</string>
-    <string name="reset_action">Đặt lại về 0</string>
-    <string name="reset_done">Đã đặt lại giờ xem hôm nay về 0.</string>
-    <string name="reset_new_date">Đã sang ngày mới. Số giờ xem được giữ nguyên.</string>
-    <plurals name="sleep_timer">
-        <item quantity="other">%1$d giây nữa sẽ khóa màn hình</item>
-    </plurals>
-    <plurals name="home_timer">
-        <item quantity="other">%1$d giây nữa sẽ chuyển về màn hình chính</item>
-    </plurals>
-    <string name="admin_missing">Hãy bật Quản trị viên thiết bị để dùng chức năng tự tắt TV.</string>
-    <string name="admin_unavailable">TV không hỗ trợ Quản trị viên thiết bị. Đã về màn hình chính.</string>
-    <string name="admin_error">Không thể khóa màn hình. Hãy kiểm tra quyền Quản trị viên thiết bị.</string>
-    <string name="remove_hint">TV sẽ ngừng giới hạn thời gian nếu gỡ ứng dụng.</string>
-    <string name="app_count">Đã chọn %1$d/%2$d　 •　 Nhấn OK để bật hoặc tắt</string>
-    <string name="time_left">Còn %1$s</string>
-    <string name="tv_clock">Giờ trên TV · %1$s</string>
-    <string name="selection">‹　%1$s　›</string>
-    <string name="hidden_permission">TV ẩn mục này. Hãy mở Cài đặt TV › Ứng dụng › Quyền truy cập đặc biệt hoặc cấp quyền bằng ADB.</string>
+    <!-- Screen texts live in the code as tr(Vietnamese, English), see Lang.kt. -->
+    <string name="app_name">Tuýt Còi</string>
     <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:windowFullscreen">true</item>
