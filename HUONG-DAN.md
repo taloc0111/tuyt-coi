@@ -15,11 +15,24 @@ Tuýt Còi giúp bố mẹ giới hạn giờ xem tivi của con trên **Android
 > [!IMPORTANT]
 > Tivi đang có **Nhắc Con • YouTube Guard** thì gỡ bản đó trước: vào Cài đặt của Nhắc Con → **Hệ thống** → **Gỡ ứng dụng an toàn**. Hai ứng dụng cùng chạy sẽ khóa chồng lên nhau.
 
-Tải tệp có đuôi `.apk` ở [trang phát hành](../../releases/latest), rồi chọn một trong hai cách.
+Có ba cách, cách đầu dễ nhất vì không cần USB hay máy tính.
+
+### Dùng Downloader (nên chọn)
+
+1. Trên tivi, vào Google Play cài **Downloader** (của AFTVnews).
+2. Mở Downloader, chọn ô nhập địa chỉ, gõ địa chỉ này rồi chọn **Go**:
+
+   ```text
+   github.com/taloc0111/tuyt-coi/releases/latest/download/Tuyt-Coi.apk
+   ```
+
+3. Tải xong, tivi hỏi có cài không. Lần đầu tivi sẽ chặn: chọn **Cài đặt**, cho phép Downloader cài ứng dụng, rồi nhấn **Back** để quay lại.
+4. Chọn **Cài đặt**, rồi **Mở**.
+5. Cài xong, xóa tệp vừa tải trong Downloader và tắt lại quyền ở bước 3.
 
 ### Dùng USB
 
-1. Chép tệp APK vào USB (nên định dạng FAT32) rồi cắm vào tivi.
+1. Tải `Tuyt-Coi.apk` ở [trang phát hành](../../releases/latest) về máy tính. Chép tệp vào USB (nên định dạng FAT32) rồi cắm vào tivi.
 2. Trên tivi, vào Google Play cài **X-plore File Manager**.
 3. Mở X-plore, chọn ổ USB, chọn tệp APK rồi nhấn **OK**.
 4. Nếu tivi chặn, vào **Cài đặt → Ứng dụng → Quyền truy cập đặc biệt → Cài ứng dụng không rõ nguồn gốc**, bật cho X-plore rồi mở lại tệp.
@@ -27,7 +40,7 @@ Tải tệp có đuôi `.apk` ở [trang phát hành](../../releases/latest), r�
 
 ### Gửi từ điện thoại qua Wi-Fi
 
-1. Tải tệp APK về điện thoại. Trên iPhone, lưu vào ứng dụng **Tệp**.
+1. Tải `Tuyt-Coi.apk` ở [trang phát hành](../../releases/latest) về điện thoại. Trên iPhone, lưu vào ứng dụng **Tệp**.
 2. Cài **LocalSend** trên điện thoại và tivi. Cài thêm **X-plore File Manager** trên tivi.
 3. Cho hai máy vào cùng Wi-Fi. Mở LocalSend trên tivi, để ở màn **Nhận**.
 4. Trên điện thoại, chọn **Gửi → Tệp**, chọn tệp APK rồi chọn tên tivi.
@@ -85,6 +98,7 @@ Cài sẵn như sau:
 - **Google Play:** Chặn, để con không tự cài hay gỡ ứng dụng.
 - **Ứng dụng mới cài:** Tính giờ. Đổi được ở dòng đầu danh sách.
 - **Ứng dụng khác đã có trên tivi:** Không giới hạn. Hãy chuyển Netflix, trình duyệt và các ứng dụng xem phim sang **Tính giờ**, nếu không con sẽ sang đó xem tiếp.
+- **Downloader:** nếu đã dùng để cài Tuýt Còi thì chuyển sang **Chặn**, vì nó có sẵn trình duyệt web.
 
 Các ứng dụng **Tính giờ** dùng chung số phút. Ví dụ con có 45 phút, xem YouTube 30 phút thì còn 15 phút cho ứng dụng khác.
 
@@ -161,7 +175,7 @@ Muốn hiện lại biểu tượng, vào **Bảo mật** và tắt **Ẩn biể
 
 ## 9. Cập nhật và gỡ
 
-- **Cập nhật:** tải tệp APK mới rồi cài đè. Mã, hồ sơ các bé và số phút đã xem được giữ nguyên.
+- **Cập nhật:** làm lại các bước ở [mục 1](#1-cài-lên-tivi) để cài đè bản mới. Địa chỉ tải luôn trỏ tới bản mới nhất. Mã, hồ sơ các bé và số phút đã xem được giữ nguyên.
 - **Gỡ:** vào **Cài đặt (Bố mẹ) → Hệ thống → Gỡ ứng dụng an toàn**. Mọi thiết lập sẽ mất.
 
 ## 10. Xử lý sự cố
