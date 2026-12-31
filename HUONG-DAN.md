@@ -94,6 +94,16 @@ Cài sẵn như sau:
 
 Các ứng dụng **Tính giờ** dùng chung số phút. Ví dụ con có 45 phút, xem YouTube 30 phút thì còn 15 phút cho ứng dụng khác.
 
+### Không cho con cài thêm ứng dụng
+
+Tuýt Còi chặn những chỗ có thể cài ứng dụng. Trong **Cài đặt (Bố mẹ) → Ứng dụng**:
+
+1. Để **Google Play Store** ở mức **Chặn**. Mức này đã chọn sẵn.
+2. Chuyển **Downloader**, **X-plore**, **LocalSend** và trình duyệt sang **Chặn**, nếu tivi có. Con có thể dùng chúng để cài ứng dụng từ ngoài.
+3. Chuyển **Ứng dụng mới cài** sang **Chặn**. Ứng dụng nào lọt vào, ví dụ cài từ điện thoại qua Google Play, con cũng phải có mã mới mở được.
+
+Khi bố mẹ muốn cài, mở Google Play và nhập mã. Cài xong nhấn **Home** là khóa lại. Muốn con dùng ứng dụng vừa cài thì chuyển nó sang **Tính giờ**.
+
 ## 5. Đặt giờ xem
 
 Vào **Cài đặt (Bố mẹ) → Thời gian**. Mọi thay đổi tự lưu.
