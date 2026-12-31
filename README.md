@@ -28,14 +28,14 @@ It is free, has no ads or accounts, and works without the Internet. The screens 
 ## Quick start
 
 1. On the TV, install **Downloader** by AFTVnews from Google Play.
-2. Open it, enter `github.com/taloc0111/tuyt-coi/releases/latest/download/Tuyt-Coi.apk` and choose **Go**. Allow Downloader to install unknown apps when the TV asks, then install. You can also get the APK from [Releases](../../releases/latest) and copy it with a USB stick.
+2. Open it, enter the code **9572953** and choose **Go**. Allow Downloader to install unknown apps when the TV asks, then install. You can also get the APK from [Releases](../../releases/latest) and copy it with a USB stick.
 3. Open Tuýt Còi and choose English under **Ngôn ngữ / Language**.
 4. Allow **Display over other apps** and **Usage access**. Turn on **Device admin** if the TV offers it.
 5. Choose **Finish**, set a 6-digit PIN, then choose **Hide (recommended)**.
 6. To open the app again, open TV Settings, enter the PIN and choose **Open Tuýt Còi Settings**.
 7. Under **Children**, add each child. Under **Apps**, set Netflix, browsers and other video apps to **Timed**. Set Downloader to **Blocked**, because it includes a web browser.
 
-To update, repeat steps 1 and 2. That address always has the newest version. PINs, profiles and watch time are kept.
+To update, repeat steps 1 and 2. The code always gets the newest version. PINs, profiles and watch time are kept.
 
 If you use *Nhắc Con • YouTube Guard*, uninstall it first. The two apps would lock the TV twice.
 

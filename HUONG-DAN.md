@@ -20,12 +20,7 @@ Có ba cách, cách đầu dễ nhất vì không cần USB hay máy tính.
 ### Dùng Downloader (nên chọn)
 
 1. Trên tivi, vào Google Play cài **Downloader** (của AFTVnews).
-2. Mở Downloader, chọn ô nhập địa chỉ, gõ địa chỉ này rồi chọn **Go**:
-
-   ```text
-   github.com/taloc0111/tuyt-coi/releases/latest/download/Tuyt-Coi.apk
-   ```
-
+2. Mở Downloader, chọn ô nhập địa chỉ, gõ mã **9572953** rồi chọn **Go**. Trang chờ hiện khoảng 6 giây rồi tự tải, không cần bấm gì.
 3. Tải xong, tivi hỏi có cài không. Lần đầu tivi sẽ chặn: chọn **Cài đặt**, cho phép Downloader cài ứng dụng, rồi nhấn **Back** để quay lại.
 4. Chọn **Cài đặt**, rồi **Mở**.
 5. Cài xong, xóa tệp vừa tải trong Downloader và tắt lại quyền ở bước 3.
@@ -175,7 +170,7 @@ Muốn hiện lại biểu tượng, vào **Bảo mật** và tắt **Ẩn biể
 
 ## 9. Cập nhật và gỡ
 
-- **Cập nhật:** làm lại các bước ở [mục 1](#1-cài-lên-tivi) để cài đè bản mới. Địa chỉ tải luôn trỏ tới bản mới nhất. Mã, hồ sơ các bé và số phút đã xem được giữ nguyên.
+- **Cập nhật:** làm lại các bước ở [mục 1](#1-cài-lên-tivi) để cài đè bản mới. Mã **9572953** luôn tải bản mới nhất. Mã bố mẹ, hồ sơ các bé và số phút đã xem được giữ nguyên.
 - **Gỡ:** vào **Cài đặt (Bố mẹ) → Hệ thống → Gỡ ứng dụng an toàn**. Mọi thiết lập sẽ mất.
 
 ## 10. Xử lý sự cố
