@@ -576,7 +576,7 @@ class SettingsActivity : Activity() {
         rows.card {
             label(tr("Tác giả · Tạ Lộc", "Author · Loc Ta"), 16, MINT, bold = true)
             label(BuildConfig.VERSION_NAME.let { tr("Tuýt Còi v$it　 ·　 Giấy phép MIT", "Tuýt Còi v$it　 ·　 MIT License") }, 14, SOFT, 5)
-            label(tr("Phát triển từ Nhắc Con của Lê Kim Phi (@lekkmphi)", "Based on Nhắc Con by Lê Kim Phi (@lekkmphi)"), 13, SOFT, 4)
+            label(tr("Có sử dụng mã nguồn của Lê Kim Phi", "Includes code by Lê Kim Phi"), 13, SOFT, 4)
         }
     }
 }
