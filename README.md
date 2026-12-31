@@ -37,8 +37,6 @@ It is free, has no ads or accounts, and works without the Internet. The screens 
 
 To update, repeat steps 1 and 2. The code always gets the newest version. PINs, profiles and watch time are kept.
 
-If you use *Nhắc Con • YouTube Guard*, uninstall it first. The two apps would lock the TV twice.
-
 <details>
 <summary>The TV hides the permission pages, or you forgot the PIN</summary>
 
@@ -86,7 +84,7 @@ The APK is in `app/build/outputs/apk/debug`. It allows a much shorter daily limi
 
 ## Credits and licence
 
-Made by **Loc Ta (Tạ Lộc)**, based on [Nhắc Con](https://github.com/lekkmphi/nhac-con-youtube-guard) by Lê Kim Phi. Released under the [MIT licence](LICENSE); keep both copyright lines when you share it.
+Made by **Loc Ta (Tạ Lộc)**. Includes code by Lê Kim Phi. Released under the [MIT licence](LICENSE); keep both copyright lines when you share it.
 
 The banner uses the [Baloo 2](https://github.com/EkType/Baloo2) typeface (SIL Open Font License).
 
