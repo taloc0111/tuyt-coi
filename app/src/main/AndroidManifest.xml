@@ -52,6 +52,11 @@
             android:launchMode="singleTop" android:excludeFromRecents="true"
             android:enableOnBackInvokedCallback="false" tools:targetApi="33"
             android:taskAffinity="com.tuytcoi.tv.gate" android:noHistory="true" />
+        <activity android:name=".UninstallGateActivity" android:exported="false"
+            android:launchMode="singleTop" android:excludeFromRecents="true"
+            android:enableOnBackInvokedCallback="false" tools:targetApi="33"
+            android:theme="@style/AppTheme.Over"
+            android:taskAffinity="com.tuytcoi.tv.uninstall" android:noHistory="true" />
         <activity android:name=".SettingsActivity" android:exported="false"
             android:noHistory="true" android:excludeFromRecents="true" />
         <service android:name=".GuardService" android:foregroundServiceType="specialUse"

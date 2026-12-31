@@ -3,12 +3,13 @@ package com.tuytcoi.tv
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
+import android.os.PowerManager
 import android.os.SystemClock
 import android.util.Log
 import android.view.KeyEvent
 
 // Covers TV settings, the uninstall prompt and blocked apps until a parent enters the PIN.
-class SettingsGateActivity : Activity() {
+open class SettingsGateActivity : Activity() {
     companion object {
         const val UNINSTALL = "uninstall"
         const val APP = "app"
@@ -110,6 +111,14 @@ class SettingsGateActivity : Activity() {
 
     override fun onStop() {
         super.onStop()
+        // When the screen goes off, the prompt stays alive underneath. It must not be there when the TV wakes up.
+        if (uninstalling && !isFinishing && !getSystemService(PowerManager::class.java).isInteractive) {
+            runCatching { startActivity(home()) }
+        }
         finish()
     }
 }
+
+// Android closes its uninstall prompt once it is fully covered. The theme of this one counts as see-through,
+// so the prompt is still there after the PIN.
+class UninstallGateActivity : SettingsGateActivity()

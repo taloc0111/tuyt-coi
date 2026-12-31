@@ -96,7 +96,7 @@ class GuardWindows(private val c: Context, private val store: Store) {
     }
 
     fun lock() = cover(Intent(c, LockActivity::class.java), LockActivity.visible)
-    fun lockSettings(uninstalling: Boolean) = cover(Intent(c, SettingsGateActivity::class.java)
+    fun lockSettings(uninstalling: Boolean) = cover(Intent(c, if (uninstalling) UninstallGateActivity::class.java else SettingsGateActivity::class.java)
         .putExtra(SettingsGateActivity.UNINSTALL, uninstalling), SettingsGateActivity.visible)
     fun lockApp(app: AppEntry) = cover(Intent(c, SettingsGateActivity::class.java)
         .putExtra(SettingsGateActivity.APP, app.pkg).putExtra(SettingsGateActivity.NAME, app.label), SettingsGateActivity.visible)
