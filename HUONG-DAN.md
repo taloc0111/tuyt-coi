@@ -14,6 +14,8 @@ Tuýt Còi giúp bố mẹ giới hạn giờ xem tivi của con trên **Android
 
 > [!IMPORTANT]
 > Tivi đang có **Nhắc Con • YouTube Guard** thì gỡ bản đó trước: vào Cài đặt của Nhắc Con → **Hệ thống** → **Gỡ ứng dụng an toàn**. Hai ứng dụng cùng chạy sẽ khóa chồng lên nhau.
+>
+> Lỡ cài cả hai thì vào **Cài đặt tivi**, nhập mã của từng ứng dụng và chọn **Vào Cài đặt TV** ở mỗi màn. Sau đó chọn **Ứng dụng → Xem tất cả ứng dụng → Nhắc Con • YouTube Guard → Gỡ cài đặt**.
 
 Có ba cách, cách đầu dễ nhất vì không cần USB hay máy tính.
 
